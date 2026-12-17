@@ -4,7 +4,7 @@
 
 SourceAdmin concentra flujos de trabajo administrativos en una GUI. Está diseñado para convivir con plugins especializados: no crea una economía, un sistema de teletransporte, un chat público ni un motor propio de sanciones.
 
-<badge color="warning">Main documenta la candidata 1.1.0-rc.1</badge>
+> **Estado:** main documenta la candidata 1.1.0-rc.1, no una release estable.
 
 - Repositorio: [Mine-Source/Source-Admin](https://github.com/Mine-Source/Source-Admin)
 - Descargas: [Releases](https://github.com/Mine-Source/Source-Admin/releases) · [GitHub Actions](https://github.com/Mine-Source/Source-Admin/actions)
