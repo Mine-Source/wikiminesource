@@ -1,8 +1,14 @@
 # Bienvenido a Mine-Source
 
-La documentación central del ecosistema **Mine-Source**. Aquí encontrarás guías, información de los plugins y recursos para administradores y desarrolladores de servidores Minecraft.
+La documentación central del ecosistema **Mine-Source**. Aquí encontrarás las guías de uso, instalación y configuración de nuestros ocho plugins, además de la arquitectura, integraciones y recursos para administradores y desarrolladores de servidores Minecraft.
 
 <div class="grid cards" markdown>
+
+-   :material-puzzle: **Catálogo de plugins**
+
+    Conoce cada plugin, todas sus funciones, comandos, permisos, integraciones, almacenamiento y limitaciones.
+
+    [Explorar los ocho plugins](plugins/index.md)
 
 -   :material-rocket-launch: **Primeros pasos**
 
@@ -10,11 +16,11 @@ La documentación central del ecosistema **Mine-Source**. Aquí encontrarás gu�
 
     [Comenzar](primeros-pasos/introduccion.md)
 
--   :material-puzzle: **Ecosistema**
+-   :material-network: **Arquitectura e integraciones**
 
-    Conoce los proyectos, módulos e integraciones disponibles.
+    Comprende qué plugin controla cada función y cómo se conectan los servicios externos.
 
-    [Explorar](ecosistema/index.md)
+    [Ver arquitectura](ecosistema/arquitectura.md) · [Ver integraciones](ecosistema/integraciones.md)
 
 -   :material-code-braces: **Desarrollo**
 
@@ -24,8 +30,18 @@ La documentación central del ecosistema **Mine-Source**. Aquí encontrarás gu�
 
 </div>
 
-## Sobre esta wiki
+## Los proyectos
 
-Esta wiki se irá ampliando con documentación verificada de cada proyecto. La información específica de versiones, comandos y configuraciones se añadirá conforme se publique y valide cada plugin.
+| Área | Plugins |
+|---|---|
+| Infraestructura y administración | [SourceCore](plugins/source-core.md), [SourceAdmin](plugins/source-admin.md) |
+| Sistemas del servidor | [SourceEconomy](plugins/source-economy.md), [SourceChat](plugins/source-chat.md), [SourceWarp](plugins/source-warp.md), [SourceGames](plugins/source-games.md), [SourceCosmetics](plugins/source-cosmetics.md) |
+| Protección | [SourceAnticheatVolt](plugins/source-anticheatvolt.md) |
 
-**Repositorio:** [Mine-Source/wikiminesource](https://github.com/Mine-Source/wikiminesource)
+## Sobre la documentación
+
+La información se contrasta con los repositorios de cada proyecto. Las versiones, funciones e integraciones pueden cambiar; cada ficha enlaza a su fuente original y distingue entre releases estables, candidatas de preproducción y artefactos de CI.
+
+**Importante:** una compilación correcta no significa que el plugin esté certificado ni libre de errores. Consulta el estado de validación antes de utilizar una versión candidata en producción.
+
+**Repositorio de esta wiki:** [Mine-Source/wikiminesource](https://github.com/Mine-Source/wikiminesource)
