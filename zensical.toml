@@ -2,9 +2,13 @@
 site_name = "Mine-Source Wiki"
 site_description = "Documentación oficial del ecosistema Mine-Source."
 site_url = "https://mine-source.github.io/wikiminesource/"
+repo_url = "https://github.com/Mine-Source/wikiminesource"
+edit_uri = "edit/main/docs/"
 docs_dir = "docs"
 site_dir = "site"
 lang = "es"
+copyright = "Mine-Source"
+extra_css = ["stylesheets/extra.css"]
 
 nav = [
   { "Inicio" = "index.md" },
@@ -21,14 +25,109 @@ nav = [
   ] },
 ]
 
+[project.markdown_extensions]
+admonition = {}
+attr_list = {}
+def_list = {}
+footnotes = {}
+md_in_html = {}
+tables = {}
+pymdownx.details = {}
+pymdownx.superfences = {}
+pymdownx.tabbed.alternate_style = true
+
 [project.theme]
 variant = "modern"
 language = "es"
+font = false
 features = [
   "navigation.instant",
+  "navigation.instant.progress",
+  "navigation.tracking",
+  "navigation.tabs",
+  "navigation.tabs.sticky",
   "navigation.sections",
+  "navigation.indexes",
+  "navigation.path",
   "navigation.top",
+  "navigation.footer",
+  "toc.follow",
   "search.suggest",
   "search.highlight",
   "content.code.copy",
+  "content.code.select",
+  "content.code.annotate",
+  "content.tabs.link",
+  "content.footnote.tooltips",
+  "content.tooltips",
+  "content.action.edit",
+  "content.action.view",
+  "content.action.copy",
 ]
+
+[project.theme.icon]
+repo = "fontawesome/brands/github"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Usar tema del sistema"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "indigo"
+accent = "cyan"
+toggle.icon = "lucide/moon"
+toggle.name = "Cambiar al modo oscuro"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "cyan"
+accent = "teal"
+toggle.icon = "lucide/sun"
+toggle.name = "Usar preferencia del sistema"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/Mine-Source/wikiminesource"
+
+[project.plugins.social]
+cards = true
+cache = true
+
+[project.plugins.llmstxt]
+full_output = "llms-full.txt"
+markdown_description = "Documentación estructurada de Mine-Source, sus proyectos, plugins e integraciones."
+
+[project.plugins.llmstxt.sections]
+"Inicio y primeros pasos" = ["index.md", "primeros-pasos/*.md"]
+"Ecosistema Mine-Source" = ["ecosistema/*.md"]
+"Desarrollo" = ["desarrollo/*.md"]
+
+[project.plugins.rss]
+feed_title = "Mine-Source Wiki"
+length = 20
+abstract_chars_count = 240
+
+[project.plugins.glightbox]
+auto = true
+auto_themed = true
+auto_caption = true
+
+[project.plugins.minify]
+minify_html = true
+minify_inline_js = true
+minify_inline_css = true
+
+[project.plugins.optimize]
+optimize_png = true
+optimize_png_speed = 5
+optimize_png_strip = true
+optimize_jpg = true
+optimize_jpg_quality = 80
+optimize_jpg_progressive = true
+
+[project.plugins.offline]
+enabled = true
