@@ -4,7 +4,7 @@
 
 SourceCore reúne funciones comunes para administrar un servidor Minecraft. Su objetivo no es sustituir cada plugin especializado, sino cubrir herramientas generales en un solo panel modular.
 
-<badge color="success">Última Release estable consultada: v1.0.11</badge>
+> **Última Release estable consultada:** v1.0.11
 
 - Repositorio: [Mine-Source/Source-Core](https://github.com/Mine-Source/Source-Core)
 - Descarga: [SourceCore v1.0.11](https://github.com/Mine-Source/Source-Core/releases/tag/v1.0.11)
