@@ -4,7 +4,7 @@
 
 SourceEconomy gestiona la economía del servidor desde el juego mediante `/eco` y menús. Utiliza un ledger transaccional en SQLite y admite varias monedas y tipos de cuenta.
 
-<badge color="success">Release estable consultada: v1.0.0</badge>
+> **Release estable consultada:** v1.0.0
 
 - Repositorio: [Mine-Source/Source-Economy](https://github.com/Mine-Source/Source-Economy)
 - Descarga: [Source-Economy v1.0.0](https://github.com/Mine-Source/Source-Economy/releases/tag/v1.0.0)
