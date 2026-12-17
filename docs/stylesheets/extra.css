@@ -1,0 +1,65 @@
+/* Mine-Source Wiki — restrained, responsive Zensical refinements. */
+
+[data-md-color-scheme="default"] {
+  color-scheme: light;
+}
+
+[data-md-color-scheme="slate"] {
+  color-scheme: dark;
+  --md-hue: 205;
+}
+
+.md-grid {
+  max-width: 1440px;
+}
+
+.md-header,
+.md-tabs {
+  box-shadow: 0 1px 0 rgba(0, 188, 212, 0.14);
+}
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3 {
+  font-weight: 720;
+  letter-spacing: -0.025em;
+}
+
+.md-typeset a {
+  text-underline-offset: 0.18em;
+}
+
+.md-typeset table:not([class]) {
+  display: table;
+  width: 100%;
+}
+
+.md-typeset pre > code {
+  tab-size: 2;
+}
+
+.md-typeset img {
+  border-radius: 0.55rem;
+}
+
+:focus-visible {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+  .md-content__inner {
+    margin-inline: 0.25rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
