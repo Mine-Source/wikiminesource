@@ -17,7 +17,23 @@ nav = [
   ] },
   { "Ecosistema" = [
     { "Visión general" = "ecosistema/index.md" },
-    { "Plugins" = "ecosistema/plugins.md" },
+    { "Arquitectura" = "ecosistema/arquitectura.md" },
+    { "Integraciones" = "ecosistema/integraciones.md" },
+  ] },
+  { "Plugins" = [
+    { "Catálogo completo" = "plugins/index.md" },
+    { "Infraestructura" = [
+      { "SourceCore" = "plugins/source-core.md" },
+      { "SourceAdmin" = "plugins/source-admin.md" },
+    ] },
+    { "Sistemas" = [
+      { "SourceEconomy" = "plugins/source-economy.md" },
+      { "SourceChat" = "plugins/source-chat.md" },
+      { "SourceWarp" = "plugins/source-warp.md" },
+      { "SourceGames" = "plugins/source-games.md" },
+      { "SourceCosmetics" = "plugins/source-cosmetics.md" },
+    ] },
+    { "Protección" = "plugins/source-anticheatvolt.md" },
   ] },
   { "Desarrollo" = [
     { "Contribuir" = "desarrollo/contribuir.md" },
@@ -103,6 +119,7 @@ markdown_description = "Documentación estructurada de Mine-Source, sus proyecto
 [project.plugins.llmstxt.sections]
 "Inicio y primeros pasos" = ["index.md", "primeros-pasos/*.md"]
 "Ecosistema Mine-Source" = ["ecosistema/*.md"]
+"Catálogo de plugins" = ["plugins/*.md"]
 "Desarrollo" = ["desarrollo/*.md"]
 
 [project.plugins.rss]
