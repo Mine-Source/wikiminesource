@@ -6,7 +6,6 @@ repo_url = "https://github.com/Mine-Source/wikiminesource"
 edit_uri = "edit/main/docs/"
 docs_dir = "docs"
 site_dir = "site"
-lang = "es"
 copyright = "Mine-Source"
 extra_css = ["stylesheets/extra.css"]
 
