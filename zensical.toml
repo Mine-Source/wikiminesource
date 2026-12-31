@@ -37,6 +37,7 @@ nav = [
   ] },
   { "Desarrollo" = [
     { "Contribuir" = "desarrollo/contribuir.md" },
+    { "Aceleración de ingeniería" = "desarrollo/aceleracion-ingenieria.md" },
   ] },
 ]
 
